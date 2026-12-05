@@ -1,0 +1,21 @@
+@startuml
+'https://plantuml.com/sequence-diagram
+
+== Conexión para Download ==
+
+Client -> Server: SYN Request: seq 0
+Server --> Client: ACK Response: seq 0
+Client --> Server: ACK Response: seq 0
+
+== Bucle ==
+
+Server -> Client: Send data: seq 1
+Client --> Server: ACK Response: seq 1
+
+== Fin ==
+
+Client --> Server: ACK Response: seq 4029
+Server -> Client: Send FIN: seq 4030
+Client --> Server: ACK Response: seq 4030
+
+@enduml

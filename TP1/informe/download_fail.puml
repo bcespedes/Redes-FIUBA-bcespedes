@@ -1,0 +1,12 @@
+@startuml
+'https://plantuml.com/sequence-diagram
+
+== Conexión para Download ==
+
+Client -> Server: SYN Request: seq 0
+
+== Archivo no existe ==
+
+Server --> Client: ACK Response: seq -1
+
+@enduml

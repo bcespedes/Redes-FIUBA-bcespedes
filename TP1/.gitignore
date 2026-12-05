@@ -1,0 +1,7 @@
+storage/*
+download/*
+src/lib/__pycache__/*
+
+.venv/*
+
+test/logs_*/
